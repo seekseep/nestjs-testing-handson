@@ -1,0 +1,9 @@
+{
+  "title": "NestJS のテスト ハンズオン",
+  "description": "NestJS で作ったメモの API に、単体テスト（Vitest）・結合テスト（Vitest と supertest）・E2E テスト（Playwright）を書きながら学ぶ",
+  "category": "backend",
+  "tags": [],
+  "publishedAt": "2026-11-20",
+  "visibility": "public",
+  "status": "published"
+}
