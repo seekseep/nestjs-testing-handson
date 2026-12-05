@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
+import handsondo from '@handsondo/starlight';
 import rehypeExternalLinks from 'rehype-external-links';
 import remarkCallout from './src/plugins/remark-callout.mjs';
 import remarkQuestions from './src/plugins/remark-questions.mjs';
@@ -111,6 +112,7 @@ export default defineConfig({
     // starlight より前に登録して、callout 変換を asides より先に走らせる。
     calloutIntegration(),
     starlight({
+      plugins: [handsondo()],
       title: 'NestJS のテスト ハンズオン',
       description: 'NestJS で作ったメモの API に、単体テスト（Vitest）・結合テスト（Vitest と supertest）・E2E テスト（Playwright）を書きながら学ぶ',
       customCss: [
